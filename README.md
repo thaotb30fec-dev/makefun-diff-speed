@@ -1,5 +1,10 @@
 # makefun-diff-speed — a faster drop-in for makefun-diff 1.0.0
 
+[![make.fun](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/thaotb30fec-dev/makefun-diff-speed/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/thaotb30fec-dev/makefun-diff-speed/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126)
+
+
 Entry for the make.fun bounty
 [`diff-speed-01-run-20261126`](https://make.fun/bounty/diff-speed-01-run-20261126)
 ("Diff two texts faster"): a faster reimplementation of make.fun's own
